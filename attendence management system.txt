@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Attendance Management System</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #4e73df, #1cc88a);
+        }
+
+        header {
+            background: #2e59d9;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav {
+            background: #224abe;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 85%;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+
+        table th {
+            background: #4e73df;
+            color: white;
+        }
+
+        table tr:nth-child(even) {
+            background: #f2f2f2;
+        }
+
+        select {
+            padding: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .btn {
+            display: block;
+            width: 200px;
+            margin: 20px auto;
+            padding: 10px;
+            background: #1cc88a;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: #17a673;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #2e59d9;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    Student Attendance Management System
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Students</a>
+    <a href="#">Attendance</a>
+    <a href="#">Reports</a>
+</nav>
+
+<div class="container">
+    <h2>Mark Attendance</h2>
+
+    <table>
+        <tr>
+            <th>Roll No</th>
+            <th>Student Name</th>
+            <th>Class</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Rahul</td>
+            <td>BCA</td>
+            <td>
+                <select>
+                    <option>Present</option>
+                    <option>Absent</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Anjali</td>
+            <td>BCA</td>
+            <td>
+                <select>
+                    <option>Present</option>
+                    <option>Absent</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Rohit</td>
+            <td>BCA</td>
+            <td>
+                <select>
+                    <option>Present</option>
+                    <option>Absent</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>104</td>
+            <td>Sneha</td>
+            <td>BCA</td>
+            <td>
+                <select>
+                    <option>Present</option>
+                    <option>Absent</option>
+                </select>
+            </td>
+        </tr>
+    </table>
+
+    <button class="btn">Submit Attendance</button>
+</div>
+
+<footer>
+    © 2026 Student Attendance System | Developed for Project
+</footer>
+
+</body>
+</html>
